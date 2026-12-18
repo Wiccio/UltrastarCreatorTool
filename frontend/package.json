@@ -1,6 +1,6 @@
 {
   "name": "ultrastar-song-generator",
-  "version": "5.0.4",
+  "version": "5.0.5",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^3.0.0",
-    "@tauri-apps/cli": "^2.10.1",
+    "@tauri-apps/cli": "2.12.6",
     "svelte": "^4.2.7",
     "vite": "^5.0.3"
   },
