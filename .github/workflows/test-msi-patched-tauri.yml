@@ -61,7 +61,7 @@ jobs:
 
       - name: Build MSI with fork CLI
         working-directory: frontend
-        run: cargo tauri build -- --bundles msi --verbose
+        run: cargo tauri build --bundles msi --verbose
 
       - uses: actions/upload-artifact@v4
         with:
